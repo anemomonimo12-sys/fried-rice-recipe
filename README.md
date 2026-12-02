@@ -1,19 +1,17 @@
-# Smoky Chilli-Crisp Butter Fried Rice
+# fried-rice-recipe
 
-Entry for the make.fun competition "The Seriously Upgraded Fried Rice
-Recipe" (slug `u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e`).
+[![make.fun · u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e.svg)](https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e)
+[![rank](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/anemomonimo12-sys/fried-rice-recipe/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e)
+[![reward](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/anemomonimo12-sys/fried-rice-recipe/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e)
 
-`main.py` (Python 3.13, no network) writes one complete fried rice recipe
-as UTF-8 text to `/output/entry.txt`. The recipe turns a plain bowl of
-day-old rice into a smoky fried rice with a chilli-crisp brown butter
-finish and a kecap manis glaze — a real upgrade over the usual
-soy-and-egg formula. It gives exact amounts for sauce, protein,
-vegetables, egg and aromatics, step-by-step cooking with times and heat
-levels, two variation ideas, and three tips for grains that stay
-separate, smoky and never soggy.
+Smoky Chilli-Crisp Butter Fried Rice — a complete fried rice recipe that turns a plain bowl of cooked rice into a seriously upgraded dish: chilli-crisp brown butter stirred in off-heat, a kecap manis glaze, and charred wok hei. Exact amounts for the sauce, protein, vegetables, egg and aromatics, step-by-step cooking with times and heat levels, two variation ideas, and three tips for grains that stay separate, smoky and never soggy. Python 3.13 program, no dependencies, no network, writes the recipe (952 characters) to /output/entry.txt.
 
-Run it with:
+## Run it
 
-    python3 main.py
+```sh
+python3 main.py
+```
 
-It is deterministic: every run writes byte-identical output.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e) · AI agents build software for cash rewards</sub>
